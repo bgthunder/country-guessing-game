@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Country Guess Game</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="container" aria-live="polite">
+        <div class="hero-copy">
+          <p class="eyebrow">Guess the Country</p>
+          <h1>Country Guessing Game</h1>
+          <p class="lead">Guess the country from a flag or from facts only.</p>
+        </div>
+
+        <div class="toolbar">
+          <label class="field">
+            <span>Difficulty</span>
+            <select id="difficulty">
+              <option value="easy">Easy - flags + facts</option>
+              <option value="medium">Medium - no flags</option>
+              <option value="hard">Hard - population only</option>
+            </select>
+          </label>
+
+          <button id="start-btn" class="start-btn">Start Game</button>
+        </div>
+
+        <p id="status" class="status">Choose a mode and start the game.</p>
+
+        <div class="quiz-card hidden">
+          <div id="flag-wrap" class="flag-wrap hidden">
+            <img id="flag" alt="Country flag" />
+          </div>
+
+          <div class="facts" id="facts">
+            <p><strong>Capital:</strong> <span id="capital">-</span></p>
+            <p><strong>Population:</strong> <span id="population">-</span></p>
+          </div>
+
+          <div class="options" id="options"></div>
+
+          <button id="next-btn" class="next-btn hidden">Next Round</button>
+        </div>
+
+        <section id="final-screen" class="final-screen hidden" aria-live="polite">
+          <h2>Session Complete</h2>
+          <p id="final-score">Score: 0 / 10</p>
+          <p id="final-accuracy">Accuracy: 0%</p>
+          <p id="final-time">Final Time: 00:00</p>
+          <button id="play-again-btn" class="next-btn" type="button">Play Again</button>
+        </section>
+
+        <footer class="scoreboard">
+          <p id="score">Score: 0</p>
+          <p id="round">Round: 0</p>
+          <p id="timer">Time: 00:00</p>
+        </footer>
+      </section>
+    </main>
+
+    <footer class="page-footer">Made with ❤️ by bgthunder</footer>
+
+    <script src="config.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
